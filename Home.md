@@ -1,3 +1,3 @@
 Welcome to the soobrosa.github.io wiki!
 
-[a](a)
+[Csípős, paradicsomos sütőtökkrémleves csicseriborsóval](a)
